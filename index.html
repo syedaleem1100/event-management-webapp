@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Horizon – Event Management</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Event Horizon</span>
+      </div>
+      <p class="tagline">Your events, brilliantly managed.</p>
+    </div>
+    <div class="header-wave">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="var(--bg)"/></svg>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- SEARCH BAR -->
+    <section class="search-section">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input type="text" id="searchInput" placeholder="Search by event name or date (YYYY-MM-DD)…" />
+      </div>
+    </section>
+
+    <!-- ADD EVENT FORM -->
+    <section class="form-section">
+      <h2 class="section-title">Add New Event</h2>
+      <form id="eventForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="eventName">Event Name</label>
+            <input type="text" id="eventName" placeholder="e.g. Annual Tech Summit" />
+          </div>
+          <div class="field">
+            <label for="eventDate">Event Date</label>
+            <input type="date" id="eventDate" />
+          </div>
+          <div class="field full">
+            <label for="eventDesc">Event Description</label>
+            <textarea id="eventDesc" rows="3" placeholder="Brief description of the event…"></textarea>
+          </div>
+        </div>
+        <div id="formWarning" class="warning hidden">⚠ Please fill in all fields before adding an event.</div>
+        <button type="submit" class="btn-add">＋ Add Event</button>
+      </form>
+    </section>
+
+    <!-- EVENTS LIST -->
+    <section class="events-section">
+      <h2 class="section-title">Upcoming &amp; Past Events <span id="eventCount" class="badge">0</span></h2>
+      <div id="eventsGrid" class="events-grid">
+        <!-- JS-rendered cards here -->
+      </div>
+      <p id="noEvents" class="no-events hidden">No events found. Add one above!</p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-name">Aleem Said</span>
+      <span class="footer-dot">·</span>
+      <span class="footer-year" id="footerYear"></span>
+      <span class="footer-dot">·</span>
+      <span class="footer-brand">Event Horizon</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
